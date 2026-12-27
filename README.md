@@ -3,7 +3,7 @@
        alt="Dhairyashil Amate - GCP Data Engineer"
        width="100%">
 </p>
-\<h1 align="center">Hi 👋, I'm Dhairyashil Amate\</h1>
+<h1 align="center">Hi 👋, I'm Dhairyashil Amate\</h1>
 
 \<h3 align="center">GCP Data Engineer | Python | SQL | BigQuery | Dataflow | Apache Beam\</h3>
 
