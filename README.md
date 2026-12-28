@@ -8,8 +8,6 @@
 
 <table>
 <tr>
-<td width="180"><img src="https://avatars.githubusercontent.com/u/333228307?v=4" alt="Dhairyashil Amate" width="160" /></td>
-<td>
 
 I build **batch and streaming data pipelines** on Google Cloud, with around 3 years of experience as a data engineer.
 
