@@ -1,6 +1,6 @@
 <h1 align="center">Dhairyashil Amate</h1>
 
-<h2 align="center">Aspiring Data Engineer</h2>
+<h2 align="center">GCP Data Engineer</h2>
 
 <p align="center">
   <strong>Building scalable data pipelines and cloud-based data solutions</strong>
@@ -10,12 +10,12 @@
   <a href="https://www.linkedin.com/in/dhairyashil-amate-048114373/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://github.com/DHAIRYASHILAMATE"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
   <a href="mailto:amatedhairyashil@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <img src="https://komarev.com/ghpvc/?username=DHAIRYASHILAMATE&label=Profile%20Views&color=4285F4&style=for-the-badge" alt="Profile views">
+  
 </p>
 
 ## Professional Summary
 
-Aspiring Data Engineer passionate about building scalable data pipelines and cloud-based data solutions. Hands-on experience with Google Cloud Platform (GCP), Apache Beam, BigQuery, Dataflow, Databricks, PySpark, and Kafka.
+GCP Data Engineer passionate about building scalable data pipelines and cloud-based data solutions. Hands-on experience with Google Cloud Platform (GCP), Apache Beam, BigQuery, Dataflow, Databricks, PySpark, and Kafka.
 
 Focused on developing practical projects, learning modern data engineering technologies, and building efficient ETL and ELT pipelines.
 
@@ -70,10 +70,7 @@ Focused on developing practical projects, learning modern data engineering techn
 
 ## GitHub Activity
 
-<p align="center">
-  <img src="https://img.shields.io/github/followers/DHAIRYASHILAMATE?label=Followers&style=for-the-badge&color=4285F4&logo=github" alt="GitHub followers">
-  <img src="https://img.shields.io/github/repos/DHAIRYASHILAMATE?label=Repositories&style=for-the-badge&color=4285F4&logo=github" alt="GitHub repositories">
-</p>
+
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=DHAIRYASHILAMATE&theme=tokyo-night&hide_border=true&area=true" alt="GitHub activity graph">
